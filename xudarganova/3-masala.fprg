@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="3-masala"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 04:42:46 "/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0wMzsiMDQ6NDE6MzEgIjsyNTc0"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0wMzsiMDQ6NDI6NDYgIjsxOzI2ODk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <output expression="a * a" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

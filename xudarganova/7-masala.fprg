@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="7-masala"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 04:52:26 "/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDQ6Mzk6NTIgIjsyNTgy"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDQ6NTI6MjYgIjsyOzI2ODc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <if expression="a &gt;= 9">
+                <then>
+                    <if expression="a &gt;=100">
+                        <then>
+                            <output expression="&quot;uch xonali&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;ikki xonali&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;bir xonali&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

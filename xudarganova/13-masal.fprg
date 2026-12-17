@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="13-masal"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 05:23:41 "/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDU6MTc6NTcgIjsyNTg0"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDU6MjM6NDEgIjsxOzI2ODI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a &lt;= b and b &lt;= c">
+                <then>
+                    <output expression="&quot;to'g'ri&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;xato&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

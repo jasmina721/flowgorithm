@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="5-masala"/>
+        <attribute name="authors" value="USER"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 04:30:30 "/>
+        <attribute name="created" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDQ6MDk6NTIgIjsyNTc5"/>
+        <attribute name="edited" value="VVNFUjtERVNLVE9QLUZJSEYxSlA7MjAyNi0xMi0xMDsiMDQ6MzA6MzAgIjsxOzI2Nzc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <declare name="ac" type="Integer" array="False" size=""/>
+            <declare name="bc" type="Integer" array="False" size=""/>
+            <assign variable="ac" expression="c - a"/>
+            <assign variable="bc" expression="c - b"/>
+            <output expression="ac" newline="True"/>
+            <output expression="bc" newline="True"/>
+            <output expression="ac + bc" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
